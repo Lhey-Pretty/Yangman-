@@ -1,0 +1,261 @@
+[
+    {
+        "id": "43",
+        "sku": "YM-BB1-NVY-38",
+        "product_name": "BB1 Navy & Gold Set",
+        "description": "A navy blue t-shirt and gold basketball jersey set featuring \"BB1\" branding and geometric side patterns.",
+        "category_id": "0"
+    },
+    {
+        "id": "44",
+        "sku": "YM-PG-BAR-37",
+        "product_name": "PG Team Barako Jersey",
+        "description": "A black jersey featuring a fierce red rooster graphic with \"PG Team Barako\" and \"MUSE\" on the back.",
+        "category_id": "0"
+    },
+    {
+        "id": "45",
+        "sku": "YM-TRI-SAN-36",
+        "product_name": "Triskelion San Antonio",
+        "description": "A white and black jersey for the San Antonio Chapter featuring \"Serra 27\" and Tau Gamma Phi emblems.",
+        "category_id": "0"
+    },
+    {
+        "id": "46",
+        "sku": "YM-OXY-SAN-35",
+        "product_name": "Oxygen Sandulan Jersey",
+        "description": "A vibrant yellow jersey with black tribal patterns and bold \"Sandulan 01\" typography on the back.",
+        "category_id": "0"
+    },
+    {
+        "id": "47",
+        "sku": "YM-UNO-BAL-34",
+        "product_name": "Uno Ballers Purple",
+        "description": "A clean purple basketball jersey set with white trim, featuring numbers \"8\" and \"24\".",
+        "category_id": "0"
+    },
+    {
+        "id": "48",
+        "sku": "YM-GLD-DUC-33",
+        "product_name": "Golden Duck Jersey",
+        "description": "An orange jersey with yellow vertical stripes, featuring \"Golden Duck 28\" and \"Tolentino 20\" on the back.",
+        "category_id": "0"
+    },
+    {
+        "id": "49",
+        "sku": "YM-ADL-BLU-32",
+        "product_name": "Adelfa Blue Pinstripe",
+        "description": "A royal blue jersey and shirt set with white pinstripes and a grey star-patterned chest band for \"Adelfa\".",
+        "category_id": "0"
+    },
+    {
+        "id": "50",
+        "sku": "YM-JUN-RED-31",
+        "product_name": "Jungkarot Red Tribal",
+        "description": "A red jersey featuring intricate black tribal prints and a flaming basketball logo for \"Jungkarot 2\".",
+        "category_id": "0"
+    },
+    {
+        "id": "51",
+        "sku": "YM-BRGY-KAW-30",
+        "product_name": "Barangay Kawit Polo",
+        "description": "A white and red sublimation polo with black accents featuring the Barangay Kawit seal.",
+        "category_id": "0"
+    },
+    {
+        "id": "52",
+        "sku": "YM-VIC-ROJA-29",
+        "product_name": "Vicente Roja Jersey",
+        "description": "A dark green and black mottled basketball jersey featuring \"Vicente\" and number \"34\" on the front.",
+        "category_id": "0"
+    },
+    {
+        "id": "53",
+        "sku": "YM-BRGY-BON-28",
+        "product_name": "Barangay Bonbon Jersey",
+        "description": "A yellow and navy blue gradient jersey with \"Barangay Bonbon\" and \"Villaruel 26\" branding.",
+        "category_id": "0"
+    },
+    {
+        "id": "54",
+        "sku": "YM-BLAKE-RTL-27",
+        "product_name": "Blake's RTL Jersey",
+        "description": "A white basketball jersey with navy and orange wave accents, customized for \"Montojo 23\".",
+        "category_id": "0"
+    },
+    {
+        "id": "55",
+        "sku": "YM-BAT-DOS-26",
+        "product_name": "Batang Dos Jersey",
+        "description": "A black jersey featuring vibrant blue flames and an anchor graphic for \"Batang Dos\".",
+        "category_id": "0"
+    },
+    {
+        "id": "56",
+        "sku": "YM-BUL-ROD-25",
+        "product_name": "Bulaklak Rodelas Jersey",
+        "description": "A light grey jersey with navy star side panels, featuring \"Bulaklak\" and \"Rodelas 17\".",
+        "category_id": "0"
+    },
+    {
+        "id": "57",
+        "sku": "YM-AGU-MAG-24",
+        "product_name": "Aguada Magayon Jersey",
+        "description": "A detailed teal jersey featuring sea shell and ocean wave illustrations for \"Aguada Magayon\".",
+        "category_id": "0"
+    },
+    {
+        "id": "58",
+        "sku": "YM-SB-MEM-23",
+        "product_name": "SB Member Cyan Polo",
+        "description": "A cyan and white polo for Sangguniang Bayan members featuring a traditional wave pattern.",
+        "category_id": "0"
+    },
+    {
+        "id": "60",
+        "sku": "YM-WAY-AC-22",
+        "product_name": "Wayana Centro Jersey",
+        "description": "A black and white splatter-paint style jersey featuring a Golden Gate Bridge inspired logo.",
+        "category_id": "0"
+    },
+    {
+        "id": "61",
+        "sku": "YM-BEV-DAN-21",
+        "product_name": "Beverly Danao Jersey",
+        "description": "A navy blue jersey with white tribal side patterns, customized for \"Beverly\" and \"Danao 18\".",
+        "category_id": "0"
+    },
+    {
+        "id": "63",
+        "sku": "YM-MSU-CCS-20",
+        "product_name": "MinSU CCS Tech Polo",
+        "description": "Yellow, black, and white polo for the College of Computer Studies (BSIT) with a circuit board design.",
+        "category_id": "0"
+    },
+    {
+        "id": "64",
+        "sku": "YM-SITE-FT-19",
+        "product_name": "SITE Flying Titans Jersey",
+        "description": "Teal and white volleyball jersey set with the \"Site Flying Titans\" logo and wave patterns.",
+        "category_id": "0"
+    },
+    {
+        "id": "65",
+        "sku": "YM-BASKET-18",
+        "product_name": "Custom Basketball Jersey",
+        "description": "Basketball jersey with flag colors (red, white, blue) and custom name\/number printing for \"Sang Ete\".",
+        "category_id": "0"
+    },
+    {
+        "id": "66",
+        "sku": "YM-SB-MEM-17",
+        "product_name": "Sangguniang Bayan Member Polo",
+        "description": "Professional polo in navy, white, and gold for members of the Sangguniang Bayan.",
+        "category_id": "0"
+    },
+    {
+        "id": "67",
+        "sku": "YM-SK-CHR-16",
+        "product_name": "SK Chairman Purple Polo",
+        "description": "Purple and white gradient polo for the SK Chairman with modern dot and line patterns.",
+        "category_id": "0"
+    },
+    {
+        "id": "68",
+        "sku": "YM-SK-MAL-15",
+        "product_name": "Barangay Maligaya SK Polo",
+        "description": "Dark green polo for the SK Chairman of Barangay Maligaya with ethnic patterns and SK logo.",
+        "category_id": "0"
+    },
+    {
+        "id": "69",
+        "sku": "YM-AKP-4TH-14",
+        "product_name": "AKP 4th Anniversary Shirt",
+        "description": "Full sublimation shirt in red and black for the 4th anniversary of Alpha Kappa Rho Bongabong Council.",
+        "category_id": "0"
+    },
+    {
+        "id": "70",
+        "sku": "YM-TGP-TRI-13",
+        "product_name": "Tau Gamma Phi Triskelion Shirt",
+        "description": "Black and white shirt featuring the Triskelion logo and Gloria Municipal Council branding with geometric patterns.",
+        "category_id": "0"
+    },
+    {
+        "id": "71",
+        "sku": "YM-TAG-CL3-12",
+        "product_name": "Tag-Ani Cluster 3 Jersey",
+        "description": "White and green gradient sports jersey with \"Tag-Ani Cluster 3\" branding and \"You may see me struggle but you will never see me stop\" quote on the back.",
+        "category_id": "0"
+    },
+    {
+        "id": "72",
+        "sku": "YM-AKP-LAB-11",
+        "product_name": "AKP Labasan Chapter Shirt",
+        "description": "A black and green sublimation shirt with dragon design and Alpha Kappa Rho logo for the Labasan Chapter.",
+        "category_id": "0"
+    },
+    {
+        "id": "73",
+        "sku": "YM-DEM-GLO-9",
+        "product_name": "Order of DeMolay Polo",
+        "description": "A black and white polo with intricate tribal patterns and \"Order of DeMolay\" text on the back.",
+        "category_id": "0"
+    },
+    {
+        "id": "74",
+        "sku": "YM-MSU-CHR-8",
+        "product_name": "MinSU Choreographer Polo",
+        "description": "A white and green polo for Mindoro State University with the \"Sulyog\" logo and traditional pattern accents.",
+        "category_id": "0"
+    },
+    {
+        "id": "75",
+        "sku": "YM-EMC-VAR-7",
+        "product_name": "EMC Varsity Jersey",
+        "description": "An Eastern Mindoro College varsity shirt featuring navy blue, gold, and white geometric patterns.",
+        "category_id": "0"
+    },
+    {
+        "id": "76",
+        "sku": "YM-MSU-REG-6",
+        "product_name": "MinSU Regional Esports Jersey",
+        "description": "A sky blue and black jersey with \"Republic of Gamers\" (ROG) branding for regional tournaments.",
+        "category_id": "0"
+    },
+    {
+        "id": "77",
+        "sku": "YM-MSU-ATH-5",
+        "product_name": "MinSU Athletics Tee",
+        "description": "A white sports shirt with green accents and \"MinSU Athletics\" branding on the front.",
+        "category_id": "0"
+    },
+    {
+        "id": "78",
+        "sku": "YM-EMC-ATH-4",
+        "product_name": "EMC Athletics Coach Tee",
+        "description": "A royal blue t-shirt with yellow \"claw\" mark designs for EMC Athletics staff.",
+        "category_id": "0"
+    },
+    {
+        "id": "79",
+        "sku": "YM-AKP-BON-3",
+        "product_name": "AKP Skeptron Anniversary Polo",
+        "description": "An Alpha Kappa Rho anniversary polo featuring bold yellow and black \"Skeptron\" graphics.",
+        "category_id": "0"
+    },
+    {
+        "id": "80",
+        "sku": "YM-MSU-PUR-2",
+        "product_name": "MinSU Purple Training Shirt",
+        "description": "A lavender and purple sublimation shirt with \"Mindoro State University\" text in the center.",
+        "category_id": "0"
+    },
+    {
+        "id": "81",
+        "sku": "YM-MSU-LHS-1",
+        "product_name": "MinSU LHS President Polo",
+        "description": "A green and white organization polo featuring a \"President\" designation for Laboratory High School.",
+        "category_id": "0"
+    }
+]

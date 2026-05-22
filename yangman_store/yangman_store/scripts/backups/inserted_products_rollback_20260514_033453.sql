@@ -1,0 +1,1 @@
+-- Rollback: delete inserted products by id

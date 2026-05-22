@@ -1,0 +1,118 @@
+{
+    "product": {
+        "id": 1,
+        "category_id": 1,
+        "sku": "TSH-001-BLK-S",
+        "product_name": "Classic Tee",
+        "description": "Classic round-neck tee, soft cotton blend",
+        "base_price": "350.00",
+        "is_customizable": 1,
+        "is_active": 1,
+        "image_url": "uploads\/IMG_20260430_091656_758.jpg",
+        "name": "YANGMAN TSHIRT 1- Classic Tee",
+        "size": "S",
+        "color": "Black",
+        "price": "350.00",
+        "created_at": "2026-05-10 09:48:01",
+        "deleted_at": null
+    },
+    "product_variants": [
+        {
+            "id": "3",
+            "product_id": "1",
+            "size": "L",
+            "color": "Gray",
+            "extra_price": "0.00"
+        },
+        {
+            "id": "5",
+            "product_id": "1",
+            "size": "M",
+            "color": "Red",
+            "extra_price": "0.00"
+        },
+        {
+            "id": "2",
+            "product_id": "1",
+            "size": "M",
+            "color": "White",
+            "extra_price": "0.00"
+        },
+        {
+            "id": "1",
+            "product_id": "1",
+            "size": "S",
+            "color": "Black",
+            "extra_price": "0.00"
+        },
+        {
+            "id": "4",
+            "product_id": "1",
+            "size": "XL",
+            "color": "Navy",
+            "extra_price": "0.00"
+        }
+    ],
+    "cart_items": [
+        {
+            "id": "3",
+            "user_id": "7",
+            "product_id": "1",
+            "quantity": "31",
+            "selected_size": "small",
+            "selected_color": "",
+            "unit_price": "350.00",
+            "created_at": "2026-05-12 09:12:40",
+            "updated_at": "2026-05-12 23:07:25"
+        },
+        {
+            "id": "5",
+            "user_id": "7",
+            "product_id": "1",
+            "quantity": "1",
+            "selected_size": "medium",
+            "selected_color": "",
+            "unit_price": "350.00",
+            "created_at": "2026-05-12 09:19:31",
+            "updated_at": "2026-05-12 09:19:31"
+        },
+        {
+            "id": "6",
+            "user_id": "7",
+            "product_id": "1",
+            "quantity": "45",
+            "selected_size": "large",
+            "selected_color": "",
+            "unit_price": "350.00",
+            "created_at": "2026-05-12 22:37:32",
+            "updated_at": "2026-05-13 00:12:36"
+        }
+    ],
+    "inventory": [
+        {
+            "id": "1",
+            "branch_id": "1",
+            "product_id": "1",
+            "variant_id": "1",
+            "supplier_id": null,
+            "qty_on_hand": "96",
+            "unit": null,
+            "cost_price": "0.00",
+            "reorder_level": "10",
+            "updated_at": "2026-05-10 09:48:01"
+        },
+        {
+            "id": "71",
+            "branch_id": "5",
+            "product_id": "1",
+            "variant_id": "1",
+            "supplier_id": null,
+            "qty_on_hand": "40",
+            "unit": null,
+            "cost_price": "0.00",
+            "reorder_level": "10",
+            "updated_at": "2026-05-10 09:48:01"
+        }
+    ],
+    "product_change_requests": []
+}

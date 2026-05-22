@@ -1,0 +1,13 @@
+START TRANSACTION;
+INSERT INTO inventory (`id`,`branch_id`,`product_id`,`variant_id`,`supplier_id`,`qty_on_hand`,`unit`,`cost_price`,`reorder_level`,`updated_at`) VALUES ('1','1','1','1',NULL,'96',NULL,'0.00','10','2026-05-10 09:48:01');
+INSERT INTO inventory (`id`,`branch_id`,`product_id`,`variant_id`,`supplier_id`,`qty_on_hand`,`unit`,`cost_price`,`reorder_level`,`updated_at`) VALUES ('71','5','1','1',NULL,'40',NULL,'0.00','10','2026-05-10 09:48:01');
+INSERT INTO cart_items (`id`,`user_id`,`product_id`,`quantity`,`selected_size`,`selected_color`,`unit_price`,`created_at`,`updated_at`) VALUES ('3','7','1','31','small','','350.00','2026-05-12 09:12:40','2026-05-12 23:07:25');
+INSERT INTO cart_items (`id`,`user_id`,`product_id`,`quantity`,`selected_size`,`selected_color`,`unit_price`,`created_at`,`updated_at`) VALUES ('5','7','1','1','medium','','350.00','2026-05-12 09:19:31','2026-05-12 09:19:31');
+INSERT INTO cart_items (`id`,`user_id`,`product_id`,`quantity`,`selected_size`,`selected_color`,`unit_price`,`created_at`,`updated_at`) VALUES ('6','7','1','45','large','','350.00','2026-05-12 22:37:32','2026-05-13 00:12:36');
+INSERT INTO product_variants (`id`,`product_id`,`size`,`color`,`extra_price`) VALUES ('3','1','L','Gray','0.00');
+INSERT INTO product_variants (`id`,`product_id`,`size`,`color`,`extra_price`) VALUES ('5','1','M','Red','0.00');
+INSERT INTO product_variants (`id`,`product_id`,`size`,`color`,`extra_price`) VALUES ('2','1','M','White','0.00');
+INSERT INTO product_variants (`id`,`product_id`,`size`,`color`,`extra_price`) VALUES ('1','1','S','Black','0.00');
+INSERT INTO product_variants (`id`,`product_id`,`size`,`color`,`extra_price`) VALUES ('4','1','XL','Navy','0.00');
+INSERT INTO products (`id`,`category_id`,`sku`,`product_name`,`description`,`base_price`,`is_customizable`,`is_active`,`image_url`,`name`,`size`,`color`,`price`,`created_at`,`deleted_at`) VALUES ('1','1','TSH-001-BLK-S','Classic Tee','Classic round-neck tee, soft cotton blend','350.00','1','1','uploads/IMG_20260430_091656_758.jpg','YANGMAN TSHIRT 1- Classic Tee','S','Black','350.00','2026-05-10 09:48:01',NULL);
+COMMIT;

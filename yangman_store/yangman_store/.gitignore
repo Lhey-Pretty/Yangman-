@@ -1,0 +1,10 @@
+.venv/
+vendor/
+node_modules/
+*.log
+
+# Environment secrets — never commit
+.env
+
+# IDE / Kiro — not for submission
+.kiro/
